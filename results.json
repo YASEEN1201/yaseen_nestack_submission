@@ -1,0 +1,55 @@
+[
+  { 
+    "review_required": false,
+    "fields": {
+      "vendor_name": { "value": "AWS India Pvt Ltd", "confidence": 0.95, "needs_review": false },
+      "amount": { "value": 1250, "confidence": 0.92, "needs_review": false },
+      "currency": { "value": "INR", "confidence": 0.9, "needs_review": false },
+      "date": { "value": "2024-03-12", "confidence": 0.9, "needs_review": false },
+      "category": { "value": "software", "confidence": 0.85, "needs_review": false },
+      "description": { "value": "Cloud compute services", "confidence": 0.85, "needs_review": false },
+      "invoice_id": { "value": "INV-20240312", "confidence": 0.9, "needs_review": false }
+    }
+  },
+  { 
+  "review_required": true,
+  "fields": {
+    "vendor_name": {
+      "value": "Zoho Corp",
+      "confidence": 0.95,
+      "needs_review": false
+    },
+    "amount": {
+      "value": 4800,
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    "currency": {
+      "value": "INR",
+      "confidence": 0.9,
+      "needs_review": false
+    },
+    "date": {
+      "value": null,
+      "confidence": 0.3,
+      "needs_review": true
+    },
+    "category": {
+      "value": "software",
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    "description": {
+      "value": "Software subscription",
+      "confidence": 0.85,
+      "needs_review": false
+    },
+    "invoice_id": {
+      "value": "ZHO-88821",
+      "confidence": 0.9,
+      "needs_review": false
+    }
+  }
+}
+  
+]
